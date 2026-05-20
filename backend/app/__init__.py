@@ -1,0 +1,1 @@
+"""LifeHub backend package."""
